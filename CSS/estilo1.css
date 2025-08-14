@@ -1,0 +1,12 @@
+body{
+    background-color: aqua;
+}
+/* bacground color = color de fondo */
+img{
+width: 200px; height: 200px;
+ /*width y height == tamaño de X cosas (en este caso la imagen) */
+}
+p {
+background-color: rgb(38, 172, 250);
+
+}
